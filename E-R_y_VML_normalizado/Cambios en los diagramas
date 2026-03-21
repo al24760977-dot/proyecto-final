@@ -1,0 +1,5 @@
+En el diagrama de adoption/adopter elimine la tabla de ingreso, agrege nombre en las tablas de mascota y persona 
+ademas de renombra las columnas de antecedentes de persona y de perfil de mascota por idoneo y adoptable respectivamente
+y que ahora almacenan datos binarios aparte de eso no hubo cambios. Em el diagrama de Donation no hubo cambios respecto al original
+mas que un renombramieto del ID del rdonador y refugio , aparte de renombrar el registro de esos ID en foreign key en las tablas de donacion
+y reembolso
